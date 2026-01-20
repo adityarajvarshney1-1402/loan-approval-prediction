@@ -3,11 +3,18 @@ import pandas as pd
 import joblib
 import matplotlib.pyplot as plt
 import seaborn as sns
+import os
 
-# Load the model and feature importance
-model = joblib.load('loan_model.pkl')
+# Get the directory where the script is located
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# Load the model and feature importance using absolute paths
+model_path = os.path.join(BASE_DIR, 'loan_model.pkl')
+importance_path = os.path.join(BASE_DIR, 'feature_importance.pkl')
+
+model = joblib.load(model_path)
 try:
-    importance_df = joblib.load('feature_importance.pkl')
+    importance_df = joblib.load(importance_path)
 except:
     importance_df = None
 
