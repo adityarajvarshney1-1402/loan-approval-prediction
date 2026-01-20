@@ -10,7 +10,7 @@ This project implements an end-to-end Machine Learning pipeline for loan approva
 
 - **High Accuracy**: Optimized Random Forest model providing consistent and reliable predictions.
 - **Data-Driven Insights**: Feature importance analysis to understand key drivers of loan approval.
-- **Web Interface**: (In Progress/Built) Flask-based web application for real-time predictions.
+- **Web Interface**: A Streamlit-based dashboard for real-time predictions and model insights.
 - **Professional Analytics**: Includes EDA (Exploratory Data Analysis) scripts for dataset visualization.
 
 ## 🛠️ Technology Stack
@@ -18,7 +18,8 @@ This project implements an end-to-end Machine Learning pipeline for loan approva
 - **Python**: Core programming language.
 - **Pandas/Scikit-learn**: Data manipulation and machine learning.
 - **Joblib**: Model serialization.
-- **Flask**: Web framework for the application layer.
+- **Streamlit**: Web framework for the interactive dashboard.
+- **Matplotlib/Seaborn**: Data visualization.
 
 ## 📂 Project Structure
 
@@ -42,7 +43,7 @@ This project implements an end-to-end Machine Learning pipeline for loan approva
 
 2. **Install Dependencies**:
    ```bash
-   pip install pandas scikit-learn flask joblib
+   pip install -r requirements.txt
    ```
 
 3. **Run the Model Training** (Optional):
@@ -52,7 +53,7 @@ This project implements an end-to-end Machine Learning pipeline for loan approva
 
 4. **Launch the Web App**:
    ```bash
-   python app.py
+   streamlit run app.py
    ```
 
 ## 📊 Model Performance
